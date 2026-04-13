@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    button {
+      padding: 5px 10px;
+      border: none;
+      background: #ff5a5a;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>チケット取り置きAPP</h1>
+
+  <input id="name" placeholder="名前">
+  <input type="number" id="count" placeholder="枚数">
+
+  <button onclick="reserve()">取り置きする</button>
+
+  <div id="result"></div>
+
+  <template id="card-template">
+    <div class="card">
+      <span>
+        <strong class="name"></strong>
+        （<span class="count"></span>枚）
+      </span>
+      <button class="delete-btn">削除</button>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
